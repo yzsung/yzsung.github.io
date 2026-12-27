@@ -8,7 +8,7 @@ author_profile: true
 
 - Habitat degradation drives metacommunities from stability to extinction by disrupting dispersal, British Ecological Society (BES) Annual Meeting, Liverpool, UK, 15–17 Dec 2026 (oral presentation)  
 
-- Tipping points and emergent phases of species diversity in ecological networks under global warming, City University of Hong Kong, Hong Kong, Nov 2026  
+- Tipping points  of  ecological networks, City University of Hong Kong, Hong Kong, Nov 2026  
 
 - Quantifying the resilience of coal energy supply in China towards carbon neutrality, The Mathematics of Behaviour: An Interdisciplinary School (Isaac Newton Institute), University of Nottingham, UK, 20–24 Jul 2026 (invited talk)  
 
