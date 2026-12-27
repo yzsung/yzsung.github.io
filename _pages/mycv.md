@@ -21,6 +21,8 @@ author_profile: true
 
 ## 💼 Employment
 
+- 2026–present, Director, Jiangsu Provincial Center for Applied Mathematics (China University of Mining and Technology)  
+
 - 01/01/2017–present, Professor, School of Mathematics, China University of Mining and Technology (CUMT)
 
 - 15/11/2024–15/11/2025, Visiting Scholar, Mathematical Institute, University of Oxford  
