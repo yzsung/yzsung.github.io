@@ -26,7 +26,9 @@ M. Hong, H. Yang, Y. Qi, J. Wu, **Y. Sun***. Synchronization of Kuramoto-oscilla
 
 X. Liu, M. Liu, D. Zhao, **Y. Sun***. Stability and reactivity of food webs with trophic interactions. Journal of Theoretical Biology, 2025, 613:112216. 👉 [DOI](https://doi.org/10.1016/j.jtbi.2025.112216)
 
-S. Liu, J. Han, Y. Liu, T. Rogers*, **Y. Sun***. Predicting oscillations in complex networks with delayed feedback. arXiv, 2026:2603.04251. 👉 arXiv: https://arxiv.org/abs/2603.04251
+R. Xiao, G. Wen\*, J. Han, W. Lin\*, P. K. Maini\*, **Y. Sun**\*. Complexity and delay shape oscillatory transitions in complex networks. **National Science Review**, 2026, nwag608 (advance online publication). 👉 [DOI](https://doi.org/10.1093/nsr/nwag608)
+
+S. Liu, J. Han, J. Liu, T. Rogers\*, **Y. Sun**\*. Predicting oscillations in complex networks with delayed feedback. **Physical Review E**, 2026, 114:024214. 👉 [DOI](https://doi.org/10.1103/qvlk-6df6)
 
 R. Xiao, Q. Gao, S. Azaele, **Y. Sun***. Effects of noise on the critical points of Turing instability in complex ecosystems. Physical Review E, 2023, 108:014407. 👉 [DOI](https://doi.org/10.1103/PhysRevE.108.014407)
 
