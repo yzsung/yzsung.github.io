@@ -51,6 +51,9 @@ author_profile: true
 
 ## 💰 Research Grants and Funding
 
+- 01/01/2027–31/12/2030, National Natural Science Foundation of China (NSFC), General Program (No. 12671613), Principal Investigator (PI)  
+  Analysis, prediction and control of resilience dynamics in spatially heterogeneous ecological networks under environmental stress
+
 - 2023–2026, National Natural Science Fund of China (No. 12271519)  
   Resilience, tipping points prediction and controllability of complex ecological networks with stochastic fluctuating interactions  
 
