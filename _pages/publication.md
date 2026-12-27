@@ -24,7 +24,7 @@ M. Hong, H. Yang, Y. Qi, J. Wu, **Y. Sun***. Synchronization of Kuramoto-oscilla
 
 **Y. Sun**\*, J. Wang, M. Qi, W. Lin, R. Salguero-Gómez\*, P. K. Maini\*. Tipping points and emergent phases of species diversity in mutualistic ecological networks under global warming. Proceedings of the National Academy of Sciences, in press, bioRxiv, 2026:2026.02.23.706386. 👉 [Preprint](https://doi.org/10.64898/2026.02.23.706386)
 
-**Y. Sun**\*, X. Yin, Z. Jin, S. Bian, W. Lin, V. Piskovsky, P. K. Maini. Habitat degradation destabilizes complex metacommunities by disrupting dispersal. **bioRxiv**, 2026:2026.11.01.763431. 👉 [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=OKRfnCMAAAAJ&sortby=pubdate&citation_for_view=OKRfnCMAAAAJ:5Y7y0xowK3MC)
+**Y. Sun**\*, X. Yin, Z. Jin, S. Bian, W. Lin, V. Piskovsky, P. K. Maini. Habitat degradation destabilizes complex metacommunities by disrupting dispersal. **bioRxiv**, 2026:2026.11.01.763431. 👉 (https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=OKRfnCMAAAAJ&sortby=pubdate&citation_for_view=OKRfnCMAAAAJ:5Y7y0xowK3MC)
 
 X. Liu, M. Liu, D. Zhao, **Y. Sun**\*. Stability and reactivity of food webs with trophic interactions. Journal of Theoretical Biology, 2025, 613:112216. 👉 [DOI](https://doi.org/10.1016/j.jtbi.2025.112216)
 
