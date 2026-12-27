@@ -6,11 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a Full Professor at the School of Mathematics, China University of Mining and Technology (CUMT), and Director of the Jiangsu Provincial Center for Applied Mathematics (China University of Mining and Technology).
-
-My research lies at the interface of applied mathematics, network science, and ecology. I am particularly interested in understanding how network structure, species interactions, and environmental fluctuations shape the resilience of ecological systems and drive critical transitions (tipping points). I develop mathematical and data-driven approaches to identify early-warning signals, predict tipping points, and design intervention and feedback-control strategies for restoring ecosystem resilience under global environmental change.
-
-More broadly, I study emergent dynamics in complex systems, including network control, collective animal motion, and multi-agent coordination.
+I am a Full Professor at the School of Mathematics, China University of Mining and Technology (CUMT), and Director of the Jiangsu Provincial Center for Applied Mathematics (CUMT). My research lies at the interface of applied mathematics, network science, and ecology. I am particularly interested in understanding how network structure, species interactions, and environmental fluctuations shape the resilience of ecological systems and drive critical transitions (tipping points). I develop mathematical and data-driven approaches to identify early-warning signals, predict tipping points, and design intervention and feedback-control strategies for restoring ecosystem resilience under global environmental change. More broadly, I study emergent dynamics in complex systems, including network control, collective animal motion, and multi-agent coordination.
 
 
 
