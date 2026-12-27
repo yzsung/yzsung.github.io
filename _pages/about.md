@@ -6,7 +6,11 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a full professor at School of Mathematics, China University of Mining and Technology. I am interested in understanding and predicting the behaviour of complex systems, particularly when network structures and environmental fluctuations are involved. Most of my work focuses on the concept of emergence—how large-scale patterns and collective behaviours arise from the interactions of individual components. In particular, I study network control, collective animal motion, the resilience of ecological networks, consensus dynamics in multi-agent systems, and tipping point prediction, aiming to uncover how interaction topologies and environmental noise shape emergent structures and functions in complex systems.
+I am a Full Professor at the School of Mathematics, China University of Mining and Technology (CUMT), and Director of the Jiangsu Provincial Center for Applied Mathematics (China University of Mining and Technology).
+
+My research lies at the interface of applied mathematics, network science, and ecology. I am particularly interested in understanding how network structure, species interactions, and environmental fluctuations shape the resilience of ecological systems and drive critical transitions (tipping points). I develop mathematical and data-driven approaches to identify early-warning signals, predict tipping points, and design intervention and feedback-control strategies for restoring ecosystem resilience under global environmental change.
+
+More broadly, I study emergent dynamics in complex systems, including network control, collective animal motion, and multi-agent coordination.
 
 
 
@@ -31,7 +35,7 @@ How can we control large-scale complex networks using a minimal number of nodes?
   <img src="/images/ecological_network.png" width="500">
 </p>
 
-How do ecosystems respond to environmental perturbations, and when do they collapse? I study how **network complexity and environmental heterogeneity** influence ecological resilience, identify tipping points, and design strategies for restoring stability under global change.
+How do ecological networks respond to environmental perturbations, and when do they undergo critical transitions? I investigate how **network structure, species interactions, habitat degradation, and climate change** shape ecosystem resilience, transient dynamics, and biodiversity loss. My work combines nonlinear dynamics, stochastic modelling, network science, and data-driven methods to identify early-warning signals, predict tipping points, and develop targeted intervention and adaptive feedback-control strategies that support ecological recovery and long-term stability.
 
 ---
 
