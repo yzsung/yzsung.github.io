@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Sun Lab"
 title_separator          : "-"
 name: &name "Yongzheng Sun"
-description: &description "Researcher in complex systems, network dynamics, and nonlinear science"
+description: &description "Applied mathematics, ecological network resilience, tipping points, and complex systems"
 
 url: https://yzsung.github.io
 baseurl: ""
@@ -27,7 +27,7 @@ author:
   avatar           : "profile.png"
   name             : "Yongzheng Sun"
   pronouns         :  "He/him"  
-  bio              : "Researcher in complex systems, network dynamics, and nonlinear science"
+  bio              : "Professor of Mathematics; Director, Jiangsu Provincial Center for Applied Mathematics (CUMT). Ecological resilience, tipping points, and network dynamics."
   location         : "China"
   employer         : "China University of Mining and Technology"
   uri              : # URL
